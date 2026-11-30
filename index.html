@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AssessorHub — 27/11/2026</title>
+<title>AssessorHub — 30/11/2026</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -135,7 +135,7 @@
     </div>
   </div>
   <div style="display:flex;align-items:center;gap:20px;">
-    <span class="date-pill">Fri, 27/11/2026 · 18:40</span>
+    <span class="date-pill">Mon, 30/11/2026 · 21:57</span>
     <span style="font-size:.75rem;color:var(--muted);display:flex;align-items:center;"><span class="pulse"></span>Atualizado hoje</span>
   </div>
 </header>
@@ -153,22 +153,22 @@
   <div class="kpi-row">
     <div class="kpi-card gold">
       <div class="kpi-label">Ibovespa</div>
-      <div class="kpi-value" style="color:var(--gold-light)">176.983,34</div>
-      <div class="kpi-change" style="color:var(--green)">▲ +0.10% ontem</div>
+      <div class="kpi-value" style="color:var(--gold-light)">178.348,23</div>
+      <div class="kpi-change" style="color:var(--green)">▲ +1.01% ontem</div>
     </div>
     <div class="kpi-card green">
       <div class="kpi-label">Dólar (USD/BRL)</div>
-      <div class="kpi-value">R$ 0,00</div>
+      <div class="kpi-value">R$ 5,55</div>
       <div class="kpi-change" style="color:var(--red)">▲ +0.00%</div>
     </div>
     <div class="kpi-card blue">
       <div class="kpi-label">CDI (anual)</div>
-      <div class="kpi-value">13,65%</div>
+      <div class="kpi-value">0,00%</div>
       <div class="kpi-change" style="color:var(--muted)">→ Referência Selic</div>
     </div>
     <div class="kpi-card red">
       <div class="kpi-label">Selic Meta</div>
-      <div class="kpi-value">13,75%</div>
+      <div class="kpi-value">0,00%</div>
       <div class="kpi-change" style="color:var(--muted)">Banco Central do Brasil</div>
     </div>
   </div>
@@ -176,7 +176,7 @@
     <div class="card">
       <div class="card-header">
         <span class="card-title">Ibovespa — Últimos 30 dias</span>
-        <span style="font-size:.75rem;color:var(--green);font-family:'DM Mono',monospace">▲ +0.10%</span>
+        <span style="font-size:.75rem;color:var(--green);font-family:'DM Mono',monospace">▲ +1.01%</span>
       </div>
       <div class="card-body">
         <svg id="mainChart" viewBox="0 0 700 160" preserveAspectRatio="none" style="width:100%;height:160px;"></svg>
@@ -187,7 +187,31 @@
       <div class="card-body" style="padding:0">
         <table class="market-table">
           <thead><tr><th>Ativo</th><th>Preço</th><th>Var. Dia</th></tr></thead>
-          <tbody></tbody>
+          <tbody><tr>
+            <td><div class="ticker-name">PETR4</div><div class="ticker-full">PETR4</div></td>
+            <td style="font-family:'DM Mono',monospace">R$ 41,83</td>
+            <td><span class="badge neg-bg">▼ 0.74%</span></td>
+        </tr><tr>
+            <td><div class="ticker-name">VALE3</div><div class="ticker-full">VALE3</div></td>
+            <td style="font-family:'DM Mono',monospace">R$ 57,60</td>
+            <td><span class="badge pos-bg">▲ 0.72%</span></td>
+        </tr><tr>
+            <td><div class="ticker-name">ITUB4</div><div class="ticker-full">ITUB4</div></td>
+            <td style="font-family:'DM Mono',monospace">R$ 43,82</td>
+            <td><span class="badge pos-bg">▲ 2.55%</span></td>
+        </tr><tr>
+            <td><div class="ticker-name">BBDC4</div><div class="ticker-full">BBDC4</div></td>
+            <td style="font-family:'DM Mono',monospace">R$ 16,05</td>
+            <td><span class="badge neg-bg">▼ 0.12%</span></td>
+        </tr><tr>
+            <td><div class="ticker-name">WEGE3</div><div class="ticker-full">WEGE3</div></td>
+            <td style="font-family:'DM Mono',monospace">R$ 50,43</td>
+            <td><span class="badge pos-bg">▲ 1.12%</span></td>
+        </tr><tr>
+            <td><div class="ticker-name">ABEV3</div><div class="ticker-full">ABEV3</div></td>
+            <td style="font-family:'DM Mono',monospace">R$ 16,02</td>
+            <td><span class="badge neg-bg">▼ 1.48%</span></td>
+        </tr></tbody>
         </table>
       </div>
     </div>
@@ -292,7 +316,7 @@
 
 <script>
 // Dados injetados pelo Python
-const IBOV_HISTORY = [171006, 169186, 167922, 165529, 167564, 166192, 168499, 172236, 171337, 172060, 171324, 172458, 169295, 169817, 167538, 166376, 164796, 164090, 166685, 176800, 176983.3438];
+const IBOV_HISTORY = [165528.92, 167563.47, 166191.45, 168498.45, 172236.05, 171336.99, 172060.43, 171324.31, 172457.76, 169295.41, 169816.64, 167537.95, 166376.43, 164796.05, 164089.81, 166684.61, 176799.84, 176573.35, 178348.2344];
 const NEWS_DATA    = [];
 
 // ── Tabs ──────────────────────────────────────────────────────────────────────
